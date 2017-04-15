@@ -3,3 +3,6 @@
   * [[Controls|Supported-devices#controls]]
   * [[Sensors & virtual devices|Supported-devices#sensors--virtual-devices]]
 * [[Tips & tricks|Tips-&-tricks]]
+  * [[Home screen button|Tips-&-tricks#home-screen-button]]
+  * [[Creating multiple dashboards|Tips-&-tricks#multiple-dashboards-on-the-same-device]]
+  * [[Securing Reacticz|Tips-&-tricks#securing-domoticz-reacticz-and-mqtt-websockets-with-httpswss]]
