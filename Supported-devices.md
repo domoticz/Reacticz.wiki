@@ -24,7 +24,7 @@ This section lists the non-interactive widgets, such as sensors and other custom
 Type | Comment | Screenshot
 ---- | ------- | ----------
 Alert |  | ![alert](https://cloud.githubusercontent.com/assets/1903597/22441076/282ce22c-e736-11e6-8d5d-073ddf319289.png)
-Contact | Also works with "Contact Door" sensors since v0.1.18 | ![closed](https://cloud.githubusercontent.com/assets/11230573/22409277/af1bd41e-e687-11e6-864a-875974144bb1.png) ![open](https://cloud.githubusercontent.com/assets/11230573/22409279/b1578ac0-e687-11e6-994a-156418f08fd0.png)
+Contact | Also works with "Contact Door" sensors since v0.1.19 | ![closed](https://cloud.githubusercontent.com/assets/11230573/22409277/af1bd41e-e687-11e6-864a-875974144bb1.png) ![open](https://cloud.githubusercontent.com/assets/11230573/22409279/b1578ac0-e687-11e6-994a-156418f08fd0.png)
 Energy | P1 smart meter is supported (displays PROD and CONS only). | ![energy](https://cloud.githubusercontent.com/assets/11230573/22352289/ca108422-e41b-11e6-8ab1-41d838cc2639.png)
 Gas |  | ![gas](https://cloud.githubusercontent.com/assets/1903597/22573994/481db07a-e9ac-11e6-9af3-8427a52a46a2.png)
 Lux sensor |  | ![lux](https://cloud.githubusercontent.com/assets/11230573/22843842/a50efa70-efdb-11e6-93b3-c2076c08423a.png)
