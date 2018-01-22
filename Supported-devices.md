@@ -6,7 +6,7 @@ This section lists the interactive widgets that Reacticz can display.
 
 Type | Comment | Screenshot
 ---- | ------- | ----------
-Blinds | Supports Blinds, Blinds Inverted, Venetian Blinds (EU/US) | ![blinds](https://cloud.githubusercontent.com/assets/12050155/24117496/c49d9b0c-0daa-11e7-824e-05298626c6de.png)
+Blinds | Supports Blinds, Blinds Inverted, Venetian Blinds (EU/US), ASP | ![blinds](https://cloud.githubusercontent.com/assets/12050155/24117496/c49d9b0c-0daa-11e7-824e-05298626c6de.png)
 Dimmer | Hue lights and other dimmer-type devices are supported. Turns into a simple on/off switch when resized to a 1x1 block. | ![dimmer](https://cloud.githubusercontent.com/assets/1903597/21552962/8a9941d4-ce05-11e6-92d5-65ca7f9d1df1.gif) (needs update)
 Door Lock | Since v0.1.21. Icon is hidden when resized to a 1x1 block. | locked:<br> ![lock closed](https://user-images.githubusercontent.com/1903597/34229626-4822ec7c-e5d5-11e7-9f98-8681fa01055e.PNG) <br>unlocked:<br> ![lock open](https://user-images.githubusercontent.com/1903597/34229627-4847f24c-e5d5-11e7-9ff9-b7e84ae2cd79.PNG)
 Group | Behaves like an On/Off switch, with an extra 'mixed' state when the controlled devices are not all on or off. | ![group](https://cloud.githubusercontent.com/assets/1903597/21552972/93fd8c6c-ce05-11e6-845d-2b53c8f54f02.gif)
